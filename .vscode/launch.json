@@ -2,6 +2,41 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Triangle",
+      "request": "launch",
+      "mainClass": "Triangle",
+      "projectName": "java-practice_7e2385dc"
+    },
+    {
+      "type": "java",
+      "name": "Circle",
+      "request": "launch",
+      "mainClass": "Circle",
+      "projectName": "java-practice_7e2385dc"
+    },
+    {
+      "type": "java",
+      "name": "Squares2",
+      "request": "launch",
+      "mainClass": "Squares2",
+      "projectName": "java-practice_7e2385dc"
+    },
+    {
+      "type": "java",
+      "name": "Squares",
+      "request": "launch",
+      "mainClass": "Squares",
+      "projectName": "java-practice_7e2385dc"
+    },
+    {
+      "type": "java",
+      "name": "TurtleFollowAlong",
+      "request": "launch",
+      "mainClass": "TurtleFollowAlong",
+      "projectName": "java-practice_7e2385dc"
+    },
+    {
+      "type": "java",
       "name": "Main",
       "request": "launch",
       "mainClass": "Unit_02.Chapter_06.Q_02_06_02.Main",

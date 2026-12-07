@@ -16,7 +16,7 @@ public class Main {
             if (ch == ' ') {
                 encrypted += ' ';
             } else {
-                int shiftedPos = ((ch - 'A' + K) % 26 + 26) % 26;
+                int shiftedPos = ((ch - 'A' + K) % 26 + 26) % 26; // 
                 char encryptedChar = (char) ('A' + shiftedPos);
                 encrypted += encryptedChar;
             }
